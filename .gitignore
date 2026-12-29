@@ -1,0 +1,3 @@
+node_modules/
+public/api/_data/*.php
+src/js/land.json
